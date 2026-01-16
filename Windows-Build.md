@@ -1,3 +1,5 @@
+# rauthy v0.33.4
+
 # Requirements
 * Node 24+
 * Visual Studio 2022
