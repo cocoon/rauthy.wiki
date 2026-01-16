@@ -6,7 +6,7 @@ createdb.exe -p 5412 -O rauthy -U postgres -w rauthybuild
 #2026 aws lc sys C11 error https://github.com/aws/aws-lc-rs/issues/961
 set AWS_LC_SYS_CFLAGS=-std:c11 -experimental:c11atomics
 
-# IMPORTANT: Start a Developer Commandline 2022, NOT 2026 
+# IMPORTANT: Start a Visual Studio Developer Command Propmt 2022, NOT 2026 
 # (if started wrong, delete all aws-lc-sys from target\release\build)
 
 cd src/wasm-modules
