@@ -1,3 +1,10 @@
+# Requirements
+* Node 24+
+* Visual Studio 2022
+* Rust 1.8+?
+* PostgreSQL
+
+
 ```
 set DATABASE_URL=postgresql://<USER>:<PW>@localhost:5412/rauthybuild
 dropdb.exe -p 5412 -U postgres -w rauthybuild
@@ -8,6 +15,8 @@ set AWS_LC_SYS_CFLAGS=-std:c11 -experimental:c11atomics
 
 # IMPORTANT: Start a Visual Studio Developer Command Propmt 2022, NOT 2026 
 # (if started wrong, delete all aws-lc-sys from target\release\build)
+
+cargo install wasm-pack mdbook mdbook-admonish
 
 cd src/wasm-modules
 #rm -rf ../../frontend/src/wasm/*
